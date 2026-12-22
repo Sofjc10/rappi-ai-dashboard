@@ -22,7 +22,7 @@ Aplicación desarrollada en Python para procesar archivos CSV contenidos en un a
 - Python
 - Streamlit
 - Pandas
-- Plotly
+- Plotly 
 
 ## Instalación y ejecución
 

@@ -1,6 +1,6 @@
 # Inteligencia de disponibilidad de tiendas
 
-Dashboard interactivo para analizar el comportamiento histórico de la métrica `synthetic_monitoring_visible_stores`.
+Dashboard interactivo para analizar el comportamiento histórico de la métrica `synthetic_monitoring_visible_stores`
 
 ## Descripción
 
